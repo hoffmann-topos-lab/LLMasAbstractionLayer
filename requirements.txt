@@ -1,0 +1,5 @@
+# Deps do harness do benchmark CLI (host/orquestrador). Python 3.10+.
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+mcp==1.29.1          # camada de abstração (cliente MCP no orquestrador, servidor no container)
+openai>=1.40         # passo 5: agente LLM via API OpenAI-compatível (Ollama)
+# TF-IDF do reward do InterCode é Python puro (sem scikit-learn/scipy).
